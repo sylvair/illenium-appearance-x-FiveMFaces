@@ -1,21 +1,17 @@
-MIT License
+# FiveMFaces Add-On License
 
-Copyright (c) 2026 sylvair
+Copyright (c) 2026 sylvair.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license applies only to original FiveMFaces contributions and FiveMFaces-provided icons in this repository. It does not replace the licenses of illenium-appearance or third-party dependencies; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted, free of charge, to use, copy, modify, and redistribute the FiveMFaces contributions, including on monetized game servers, provided that:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. This notice and the FiveMFaces attribution remain with redistributed copies.
+2. The FiveMFaces contributions, this add-on, and modified versions of them are not sold, licensed for a fee, or included in a paid resource or paid bundle without prior written permission from the copyright holder.
+3. Third-party copyright notices and license terms remain intact.
+
+The permission above does not restrict rights granted by third-party licenses for their own material.
+
+This license applies to the FiveMFaces contributions distributed with this release and later releases. Copies previously distributed under the MIT License retain the permissions granted by that license.
+
+THE FIVEMFACES CONTRIBUTIONS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM OR DAMAGES ARISING FROM THEIR USE.

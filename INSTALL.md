@@ -5,8 +5,8 @@ This package adds FiveMFaces face JSON import and export to **illenium-appearanc
 ## Install
 
 1. Stop the server or the `illenium-appearance` resource.
-2. Back up the resource's `web/dist` directory.
-3. Copy the **`web` folder inside this package** into the root of your `illenium-appearance` resource. Allow the files to merge and overwrite `web/dist/index.html`.
+2. Back up the resource's `web/dist` directory and `game/nui.lua` file.
+3. Copy the **`web` and `game` folders inside this package** into the root of your `illenium-appearance` resource. Allow the folders to merge and overwrite matching files.
 4. Start the resource or server again.
 
 Example destination:
@@ -15,7 +15,7 @@ Example destination:
 resources/[appearance]/illenium-appearance/web/dist/index.html
 ```
 
-The package includes the three FiveMFaces SVG icons inside the built JavaScript file. Keep `web/dist/index.html` and `web/dist/assets/index.29f94f02.js` together.
+The package includes the three FiveMFaces SVG icons inside the built JavaScript file. Keep `web/dist/index.html`, `web/dist/assets/index.35cee9fd.js`, and `game/nui.lua` together. The Lua file passes the resource's selected locale to the UI.
 
 ## Use
 
@@ -23,4 +23,4 @@ Open the character appearance menu. Hover over the FiveMFaces button near the bo
 
 ## Compatibility and removal
 
-This build is based on **illenium-appearance v5.7.0**. Replacing the web UI on another version or a customized build may overwrite its UI changes. To remove this package, restore your backed-up `web/dist` directory.
+This build is based on **illenium-appearance v5.7.0**. Replacing files on another version or a customized build may overwrite its changes. To remove this package, restore your backed-up `web/dist` directory and `game/nui.lua` file.
